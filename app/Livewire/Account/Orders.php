@@ -8,6 +8,8 @@ use Livewire\Component;
 #[Layout('layouts.account')]
 class Orders extends Component
 {
+    public string $status = 'all';
+    
     public function render()
     {
         return view('livewire.account.orders');

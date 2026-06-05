@@ -25,6 +25,9 @@ Route::middleware('auth')->group(function () {
         ->name('account.address');
 });
 
+Route::view('shop', 'shop')
+    ->middleware(['auth'])
+    ->name('shop');
 // Route::view('account/profile', 'account')
 //     ->middleware(['auth'])
 //     ->name('account.profile');
