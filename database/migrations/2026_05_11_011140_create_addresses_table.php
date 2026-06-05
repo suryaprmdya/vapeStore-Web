@@ -16,10 +16,19 @@ return new class extends Migration
             $table->foreignId('user_id')->constrained()->onDelete('cascade');
             $table->string('recipient_name');
             $table->string('phone');
-            $table->text('full_address');
+            $table->string('province');
             $table->string('city');
+            // $table->foreignId('province_id')
+            //     ->nullable()
+            //     ->constrained()
+            //     ->nullOnDelete();
+            // $table->foreignId('city_id')
+            //     ->nullable()
+            //     ->constrained()
+            //     ->nullOnDelete();
+            $table->text('address');
             $table->string('postal_code');
-            $table->boolean('is_primary')->default(false);
+            $table->boolean('is_default')->default(false);
             $table->timestamps();
         });
     }

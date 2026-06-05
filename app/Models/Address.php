@@ -11,21 +11,32 @@ class Address extends Model
         'user_id',
         'recipient_name',
         'phone',
-        'full_address',
-        'city',
+        'province_id',
+        'address',
+        'city_id',
         'postal_code',
-        'is_primary',
+        'is_default',
     ];
 
     protected function casts(): Array
     {
         return [
-            'is_primary' => 'boolean',
+            'is_default' => 'boolean',
         ];
     }
 
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
+    }
+
+    public function province(): BelongsTo
+    {
+        return $this->belongsTo(Province::class);
+    }
+
+    public function city(): BelongsTo
+    {
+        return $this->belongsTo(City::class);
     }
 }
