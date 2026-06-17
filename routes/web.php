@@ -1,8 +1,8 @@
 <?php
 
-use App\Livewire\Account\Address;
-use App\Livewire\Account\Orders;
-use App\Livewire\Account\Profile;
+use App\Livewire\Pages\Account\Address;
+use App\Livewire\Pages\Account\Orders;
+use App\Livewire\Pages\Account\Profile;
 use Illuminate\Support\Facades\Route;
 // use App\Http\Controllers\ProfileController;
 

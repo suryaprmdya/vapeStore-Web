@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Livewire\Account;
+namespace App\Livewire\Pages\Account;
 
 use Livewire\Attributes\Layout;
 use Livewire\Component;
@@ -12,6 +12,6 @@ class Orders extends Component
     
     public function render()
     {
-        return view('livewire.account.orders');
+        return view('livewire.pages.account.orders');
     }
 }

@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Livewire\Account;
+namespace App\Livewire\Pages\Account;
 
 use App\Models\Address as AddressModel;
 use App\Models\City;
@@ -314,6 +314,6 @@ class Address extends Component
 
     public function render()
     {
-        return view('livewire.account.address');
+        return view('livewire.pages.account.address');
     }
 }

@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Livewire\Account;
+namespace App\Livewire\Pages\Account;
 
 use Illuminate\Support\Facades\Hash;
 use Livewire\Attributes\Layout;
@@ -95,6 +95,6 @@ class Profile extends Component
 
     public function render()
     {
-        return view('livewire.account.profile');
+        return view('livewire.pages.account.profile');
     }
 }
