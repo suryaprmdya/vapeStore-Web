@@ -43,6 +43,12 @@ new class extends Component {
                         {{ __('Log Out') }}
                     </x-dropdown-link>
                 </button>
+
+                {{-- <button href="{{ route('products') }}" wire:navigate class="ms-3">
+                    <x-dropdown-link>
+                        {{ __('Products') }}
+                    </x-dropdown-link>
+                </button> --}}
                 
                 <button href="{{ route('carts') }}" wire:navigate class="ms-3">
                     <x-heroicon-s-shopping-cart class="w-8 h-8 hover:bg-gray-300" />

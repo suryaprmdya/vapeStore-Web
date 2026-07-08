@@ -3,6 +3,7 @@
 use App\Livewire\Pages\Account\Address;
 use App\Livewire\Pages\Account\Orders;
 use App\Livewire\Pages\Account\Profile;
+use App\Livewire\Pages\Products\ProductsIndex;
 use Illuminate\Support\Facades\Route;
 // use App\Http\Controllers\ProfileController;
 
@@ -28,6 +29,10 @@ Route::middleware('auth')->group(function () {
 Route::view('shop', 'shop')
     ->middleware(['auth'])
     ->name('shop');
+
+Route::get('products', ProductsIndex::class)
+    // ->middleware(['auth'])
+    ->name('products.index');
 // Route::view('account/profile', 'account')
 //     ->middleware(['auth'])
 //     ->name('account.profile');
